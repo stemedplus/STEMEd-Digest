@@ -57,6 +57,11 @@ jobs:
           --out output
           --previous "${{ steps.pages.outputs.base_url }}"
           --allow-errors
+      - name: Write the sitemap for search engines
+        run: |
+          if [ -f "$RUNNER_TEMP/stemedplus-theme/sitemap.py" ]; then
+            python "$RUNNER_TEMP/stemedplus-theme/sitemap.py" output https://stemedplus.github.io/STEMEd-Digest/
+          fi
       - uses: actions/upload-pages-artifact@v5
         with:
           path: output
