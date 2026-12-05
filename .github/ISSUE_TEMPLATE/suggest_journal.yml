@@ -3,6 +3,10 @@ description: Suggest a journal that publishes STEM+ education research or practi
 title: "Add journal: <journal name>"
 labels: ["suggest journal"]
 body:
+  - type: markdown
+    attributes:
+      value: |
+        Once a maintainer adds the journal, its new articles show in the Digest within 24 hours (the Digest updates once a day).
   - type: input
     id: journal
     attributes:
