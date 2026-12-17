@@ -15,10 +15,9 @@ class FieldDisciplineTests(unittest.TestCase):
         self.assertEqual(feeds.slug("Earth Science"), "earth-science")
 
     def test_field_disciplines_come_from_the_shared_list(self):
-        self.assertEqual(
-            feeds.FIELD_DISCIPLINES,
-            ("History & Philosophy of Science", "Human Dimensions", "Science & Health Communication"),
-        )
+        # The shared list can add field disciplines (Broadening Participation, in version 8); these stay.
+        for name in ("History & Philosophy of Science", "Human Dimensions", "Science & Health Communication"):
+            self.assertIn(name, feeds.FIELD_DISCIPLINES)
 
     def test_every_configured_discipline_exists(self):
         journals = json.loads((ROOT / "config" / "journals.json").read_text())["journals"]
