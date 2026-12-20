@@ -3,7 +3,8 @@
   "name": "STEMEd+ Commons",
   "api": "https://works.hcommons.org/api",
   "collection": "stemedplus",
-  "collection_url": "https://works.hcommons.org/collections/stemedplus/",
+  "collection_url": "https://stemedplus.github.io/stemed-library/",
+  "add_url": "https://stemedplus.github.io/stemed-deposit/",
   "subcollection_disciplines": {
     "entomologyeducation": ["Bioscience"],
     "steminagriculturaleducation": ["Agriculture"]

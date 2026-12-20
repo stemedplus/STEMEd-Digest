@@ -65,7 +65,7 @@ def to_markdown(d: dict, site: dict, commons_cfg: dict) -> str:
     else:
         out.append("Nothing new this week.")
     out += ["", f"Have a paper, poster, lesson plan, instrument, or dataset to share? Add it to the "
-                f"[{commons_cfg['name']} Collection]({commons_cfg['collection_url']}).",
+                f"[{commons_cfg['name']} Library]({commons_cfg.get('add_url') or commons_cfg['collection_url']}).",
             "", "## New in journals", ""]
     if not d["journals"]:
         out.append("No new journal articles this week.")
@@ -87,7 +87,7 @@ def _li(i: Item) -> str:
 
 def to_html(d: dict, site: dict, commons_cfg: dict) -> str:
     title = f"{site['title']}: {d['dates']}"
-    curl = html.escape(commons_cfg["collection_url"])
+    curl = html.escape(commons_cfg.get("add_url") or commons_cfg["collection_url"])
     cname = html.escape(commons_cfg["name"])
     commons = "".join(_li(i) for i in d["commons"]) or "<li class=\"none\">Nothing new this week.</li>"
     urls = d.get("journal_urls", {})
@@ -125,7 +125,7 @@ def to_html(d: dict, site: dict, commons_cfg: dict) -> str:
 <h1>{html.escape(title)}</h1>
 <p class="lede">{html.escape(_lede(d, commons_cfg["name"]))}</p>
 <section class="commons"><h2>Recently added to {cname}</h2><ul>{commons}</ul>
-<p class="invite">Have a paper, poster, lesson plan, instrument, or dataset to share? <a href="{curl}" target="_blank" rel="noopener noreferrer">Add it to the {cname} Collection</a>.</p></section>
+<p class="invite">Have a paper, poster, lesson plan, instrument, or dataset to share? <a href="{curl}">Add it to the {cname} Library</a>.</p></section>
 <h2>New in journals</h2>{journals}
 <h2>New preprints</h2><p class="note">{PREPRINT_NOTE}</p>{extra(d["preprints"])}
 <h2>New dissertations and theses</h2><p class="note">{DISSERTATION_NOTE}</p>{extra(d["dissertations"])}
