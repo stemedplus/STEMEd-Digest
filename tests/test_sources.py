@@ -240,7 +240,7 @@ class BuildTests(unittest.TestCase):
             self.assertIn("## Recently added to STEMEd+ Commons", commons_part)
             self.assertIn("Water Cycle Lesson Plan", commons_part)        # deposited Oct 30, within the week
             self.assertNotIn("Soil Science Lab", commons_part)           # deposited 2025
-            self.assertIn("Add it to the [STEMEd+ Commons Collection]", commons_part)
+            self.assertIn("Add it to the [STEMEd+ Commons Library]", commons_part)
             self.assertIn("### [Chemistry Education Research and Practice](https://pubs.rsc.org/en/journals/journalissues/rp) (4)", journal_part)
             self.assertLess(md.index("Recently added to STEMEd+ Commons"), md.index("New in journals"))
 
@@ -369,7 +369,7 @@ class BuildTests(unittest.TestCase):
         d = digest.build([], build.load_config("site.json"), COMMONS_CFG, NOW)
         md = digest.to_markdown(d, build.load_config("site.json"), COMMONS_CFG)
         self.assertIn("Nothing new this week.", md)
-        self.assertIn("Add it to the [STEMEd+ Commons Collection]", md)
+        self.assertIn("Add it to the [STEMEd+ Commons Library]", md)
 
 
 class JournalListTests(unittest.TestCase):

@@ -12,7 +12,7 @@ A rolling twelve months of new work in STEM+ teaching and STEM+ education resear
   Wildlife, Society & Natural Resources, Ecology and Society, People and Nature, and others). 54 are sponsored by professional societies (NABT,
   AAPT, ASEE, NCTM, AMEE, AACP, and more); all come from established publishers, and
   none from MDPI, Frontiers, or predatory publishers.
-* **The [STEMEd+ Commons Collection](https://works.hcommons.org/collections/stemedplus/)**
+* **The [STEMEd+ Library](https://stemedplus.github.io/stemed-library/)**
   and all of its subcollections on Knowledge Commons Works, including papers, chapters,
   lesson plans, instruments, figures, and data
 * **Preprints** from [EdArXiv](https://edarxiv.org/) (STEM+ education preprints only),
