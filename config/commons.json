@@ -4,7 +4,7 @@
   "api": "https://works.hcommons.org/api",
   "collection": "stemedplus",
   "collection_url": "https://stemedplus.org/library/",
-  "add_url": "https://stemedplus.org/deposit/",
+  "add_url": "https://stemedplus.github.io/stemed-start-here/add-a-work/",
   "subcollection_disciplines": {
     "entomologyeducation": ["Bioscience"],
     "steminagriculturaleducation": ["Agriculture"]
